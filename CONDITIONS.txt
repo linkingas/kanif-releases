@@ -1,0 +1,11 @@
+﻿CONDITIONS D'UTILISATION DE KANIF
+
+1. Kanif peut être installé et utilisé gratuitement, à titre personnel ou professionnel.
+
+2. Tous les droits sur Kanif restent réservés à son auteur. Le code source n'est pas fourni. L'installateur peut être partagé gratuitement, complet et sans modification.
+
+3. Kanif contient des composants d'autres éditeurs, dont Microsoft et Oracle. Ils restent soumis à leurs propres licences, réunies dans le dossier « licences » de l'installation. En utilisant Kanif, tu acceptes de les respecter. En particulier, sauf si la loi le permet, il est interdit de décompiler les composants de Microsoft et d'Oracle, de retirer leurs mentions de droits ou de les distribuer séparément.
+
+4. Un script s'exécute avec tes droits Windows, sans isolation. N'exécute que du code auquel tu fais confiance.
+
+5. Kanif est fourni « en l'état », sans aucune garantie. Dans les limites permises par la loi, son auteur ne peut pas être tenu responsable des dommages liés à son utilisation, y compris une perte de données.
