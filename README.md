@@ -2,18 +2,20 @@
 
 # Kanif
 
-Write a bit of code, see the result right away. Kanif is a code playground for Windows, for C#, VB, F# and SQL, with an interface in French for now.
+Write a bit of code, see the result right away. Kanif is a code playground for Windows, for C#, VB, F# and SQL, with an interface in English or French.
 
 ## Download
 
-Get `Kanif-Setup-1.5.0.exe` from the [releases](../../releases/latest).
+Get `Kanif-Setup-1.6.1.exe` from the [releases](../../releases/latest).
 
 - Windows 10 or 11, 64-bit
 - [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) and [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/); the installer offers to download them if they are missing
 - No administrator rights needed
 - The installer is not signed: Windows may show a warning
 
-SHA-256: `072cfe96146c2bc7ce52851aaf908be573d566e8750b9a48439b88c957826374`
+SHA-256: `52df60da951cebafbf1ec69cc89d326f25483098c8343138117d849c5e3be024`
+
+The interface is in English by default. To switch to French: **Settings › Language**.
 
 ## What it does
 
