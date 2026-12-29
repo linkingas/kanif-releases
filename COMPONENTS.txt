@@ -4,7 +4,7 @@ Monaco Editor, monaco-vim, CodeMirror and xterm.js: see the LICENSE file in thei
 
 ==============================================================================
 Azure.Core 1.65.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/Azure/azure-sdk-for-net/blob/Azure.Core_1.65.0/sdk/core/Azure.Core/README.md
 
@@ -16,7 +16,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Fantomas.Core 8.1.5
-Licence : Apache-2.0
+License: Apache-2.0
 Copyright © 2026
 https://fsprojects.github.io/fantomas/
 
@@ -24,7 +24,7 @@ Texte complet : apache-2.0.txt
 
 ==============================================================================
 Fantomas.FCS 8.1.5
-Licence : Apache-2.0
+License: Apache-2.0
 Copyright © 2026
 https://fsprojects.github.io/fantomas/
 
@@ -32,7 +32,7 @@ Texte complet : apache-2.0.txt
 
 ==============================================================================
 FSharp.Compiler.Service 43.10.115
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/fsharp
 
@@ -44,7 +44,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 FSharp.Core 10.0.115
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/fsharp
 
@@ -56,7 +56,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Humanizer.Core 2.14.1
-Licence : MIT
+License: MIT
 Copyright (c) .NET Foundation and Contributors
 https://github.com/Humanizr/Humanizer
 
@@ -68,7 +68,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 ICSharpCode.Decompiler 11.3.0.10298
-Licence : MIT
+License: MIT
 Copyright 2011-2026 AlphaSierraPapa
 https://github.com/icsharpcode/ILSpy/
 
@@ -80,7 +80,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 linq2db 6.6.0
-Licence : MIT
+License: MIT
 Copyright © 2026 Igor Tkachev, Ilya Chudin, Svyatoslav Danyliv, Dmitry Lukashenko, and others
 https://linq2db.github.io/
 
@@ -92,7 +92,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.Bcl.AsyncInterfaces 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -1523,7 +1523,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 Microsoft.Bcl.Cryptography 11.0.1
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -3342,7 +3342,7 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==============================================================================
 Microsoft.CodeAnalysis.Common 5.12.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/roslyn
 
@@ -3354,7 +3354,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.CodeAnalysis.CSharp.Features 5.12.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/roslyn
 
@@ -3366,7 +3366,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.CodeAnalysis.CSharp.Workspaces 5.12.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/roslyn
 
@@ -3378,7 +3378,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.CodeAnalysis.CSharp 5.12.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/roslyn
 
@@ -3390,7 +3390,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.CodeAnalysis.Elfie 1.0.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/microsoft/elfie-arriba
 
@@ -3402,7 +3402,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.CodeAnalysis.Features 5.12.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/roslyn
 
@@ -3414,7 +3414,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.CodeAnalysis.Scripting.Common 5.12.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/roslyn
 
@@ -3426,7 +3426,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.CodeAnalysis.VisualBasic.Features 5.12.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/roslyn
 
@@ -3438,7 +3438,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.CodeAnalysis.VisualBasic.Workspaces 5.12.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/roslyn
 
@@ -3450,7 +3450,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.CodeAnalysis.VisualBasic 5.12.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/roslyn
 
@@ -3462,7 +3462,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.CodeAnalysis.Workspaces.Common 5.12.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/roslyn
 
@@ -3474,7 +3474,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.Data.SqlClient.Extensions.Abstractions 8.0.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://aka.ms/sqlclientproject
 
@@ -3486,7 +3486,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.Data.SqlClient.Extensions.Azure 8.0.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://aka.ms/sqlclientproject
 
@@ -3498,7 +3498,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.Data.SqlClient.Internal.Logging 8.0.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://aka.ms/sqlclientproject
 
@@ -3510,7 +3510,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.Data.SqlClient.SNI.runtime 8.0.0
-Licence : voir ci-dessous
+License: see below
 © Microsoft Corporation. All rights reserved.
 https://aka.ms/sqlclientproject
 
@@ -3564,7 +3564,7 @@ IF YOU COMPLY WITH THESE LICENSE TERMS, YOU HAVE THE RIGHTS BELOW.
 
 ==============================================================================
 Microsoft.Data.SqlClient 8.0.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://aka.ms/sqlclientproject
 
@@ -3576,7 +3576,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.Data.Sqlite.Core 11.0.1
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://docs.microsoft.com/dotnet/standard/data/sqlite/
 
@@ -3588,7 +3588,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.DiaSymReader 2.2.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/dotnet/symreader
 
@@ -3600,7 +3600,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.Extensions.Caching.Abstractions 10.0.15
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -5031,7 +5031,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 Microsoft.Extensions.Caching.Memory 10.0.15
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -6462,7 +6462,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 Microsoft.Extensions.Configuration.Abstractions 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -7893,7 +7893,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 Microsoft.Extensions.DependencyInjection.Abstractions 11.0.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -9606,7 +9606,7 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==============================================================================
 Microsoft.Extensions.Diagnostics.Abstractions 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -11037,7 +11037,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 Microsoft.Extensions.FileProviders.Abstractions 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -12468,7 +12468,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 Microsoft.Extensions.Hosting.Abstractions 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -13899,7 +13899,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 Microsoft.Extensions.Logging.Abstractions 11.0.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -15612,7 +15612,7 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==============================================================================
 Microsoft.Extensions.Options 10.0.15
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -17043,7 +17043,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 Microsoft.Extensions.Primitives 10.0.15
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -18474,7 +18474,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 Microsoft.Identity.Client.Broker 4.92.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://go.microsoft.com/fwlink/?linkid=844761
 
@@ -18486,7 +18486,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.Identity.Client.Extensions.Msal 4.92.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://go.microsoft.com/fwlink/?linkid=844761
 
@@ -18498,7 +18498,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.Identity.Client 4.92.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://go.microsoft.com/fwlink/?linkid=844761
 
@@ -18510,7 +18510,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.IdentityModel.Abstractions 8.23.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet
 
@@ -18522,7 +18522,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.IdentityModel.JsonWebTokens 8.23.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet
 
@@ -18534,7 +18534,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.IdentityModel.Logging 8.23.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet
 
@@ -18546,7 +18546,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.IdentityModel.Protocols.OpenIdConnect 8.23.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet
 
@@ -18558,7 +18558,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.IdentityModel.Protocols 8.23.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet
 
@@ -18570,7 +18570,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.IdentityModel.Tokens 8.23.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet
 
@@ -18582,7 +18582,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.SqlServer.Server 1.0.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://aka.ms/sqlclientproject
 
@@ -18594,7 +18594,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Microsoft.SqlServer.Types 160.1000.6
-Licence : voir ci-dessous
+License: see below
 Copyright (c) Microsoft Corporation.
 
 
@@ -18648,7 +18648,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
 
 ==============================================================================
 Microsoft.Web.WebView2 1.0.4443.33
-Licence : voir ci-dessous
+License: see below
 © Microsoft Corporation. All rights reserved.
 https://aka.ms/webview
 
@@ -18770,7 +18770,7 @@ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==============================================================================
 MySqlConnector 3.1.0
-Licence : MIT
+License: MIT
 Copyright 2016–2026 Bradley Grainger
 https://mysqlconnector.net/
 
@@ -18782,7 +18782,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 Npgsql 11.0.0
-Licence : PostgreSQL
+License: PostgreSQL
 Copyright 2026 © The Npgsql Development Team
 https://github.com/npgsql/npgsql
 
@@ -18794,7 +18794,7 @@ THE COPYRIGHT HOLDERS SPECIFICALLY DISCLAIM ANY WARRANTIES, INCLUDING, BUT NOT L
 
 ==============================================================================
 Oracle.ManagedDataAccess.Core 23.26.401
-Licence : voir ci-dessous
+License: see below
 Copyright © 2026, Oracle and/or its affiliates
 https://www.oracle.com/database/technologies/appdev/dotnet.html
 
@@ -18844,7 +18844,7 @@ Last updated:  28 June 2022
 
 ==============================================================================
 SQLite 3.53.4
-Licence : voir ci-dessous
+License: see below
 Copyright 2014-2026 SourceGear, LLC
 https://sqlite.org/
 
@@ -18855,7 +18855,7 @@ https://sqlite.org/copyright.html
 
 ==============================================================================
 SQLitePCLRaw.config.e_sqlite3 3.0.5
-Licence : Apache-2.0
+License: Apache-2.0
 Copyright 2014-2026 SourceGear, LLC
 
 
@@ -18863,7 +18863,7 @@ Texte complet : apache-2.0.txt
 
 ==============================================================================
 SQLitePCLRaw.core 3.0.5
-Licence : Apache-2.0
+License: Apache-2.0
 Copyright 2014-2025 SourceGear, LLC
 
 
@@ -18871,7 +18871,7 @@ Texte complet : apache-2.0.txt
 
 ==============================================================================
 SQLitePCLRaw.provider.e_sqlite3 3.0.5
-Licence : Apache-2.0
+License: Apache-2.0
 Copyright 2014-2025 SourceGear, LLC
 
 
@@ -18879,7 +18879,7 @@ Texte complet : apache-2.0.txt
 
 ==============================================================================
 System.ClientModel 1.17.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/Azure/azure-sdk-for-net/blob/System.ClientModel_1.17.0/sdk/core/System.ClientModel/README.md
 
@@ -18891,7 +18891,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 System.Composition.AttributedModel 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -20322,7 +20322,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 System.Composition.Convention 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -21753,7 +21753,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 System.Composition.Hosting 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -23184,7 +23184,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 System.Composition.Runtime 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -24615,7 +24615,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 System.Composition.TypedParts 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -26046,7 +26046,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 System.Configuration.ConfigurationManager 10.0.15
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -27477,7 +27477,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 System.Diagnostics.DiagnosticSource 11.0.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -29190,7 +29190,7 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==============================================================================
 System.Diagnostics.EventLog 10.0.15
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -30621,7 +30621,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 System.Diagnostics.PerformanceCounter 8.0.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -31926,7 +31926,7 @@ https://github.com/SixLabors/ImageSharp/blob/f4f689ce67ecbcc35cebddba5aacb603e6d
 
 ==============================================================================
 System.DirectoryServices.Protocols 8.0.2
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -33231,7 +33231,7 @@ https://github.com/SixLabors/ImageSharp/blob/f4f689ce67ecbcc35cebddba5aacb603e6d
 
 ==============================================================================
 System.IdentityModel.Tokens.Jwt 8.23.0
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet
 
@@ -33243,7 +33243,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ==============================================================================
 System.Memory.Data 10.0.10
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -34674,7 +34674,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 System.Security.Cryptography.Pkcs 10.0.15
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -36105,7 +36105,7 @@ You are solely responsible for determining the appropriateness of using and dist
 
 ==============================================================================
 System.Security.Cryptography.ProtectedData 11.0.1
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
@@ -37924,7 +37924,7 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==============================================================================
 System.Threading.RateLimiting 10.0.15
-Licence : MIT
+License: MIT
 © Microsoft Corporation. All rights reserved.
 https://dot.net/
 
