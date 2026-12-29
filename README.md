@@ -1,30 +1,30 @@
-<img src="kanif-icone.svg" width="96" alt="">
+<img src="kanif-icon.svg" width="96" alt="">
 
 # Kanif
 
-Écris un bout de code, vois le résultat aussitôt. Kanif est un bac à sable pour Windows, en C#, VB, F# et SQL, avec une interface en français.
+Write a bit of code, see the result right away. Kanif is a code playground for Windows, for C#, VB, F# and SQL, with an interface in French for now.
 
-## Télécharger
+## Download
 
-Prends `Kanif-Setup-1.5.0.exe` dans les [versions publiées](../../releases/latest).
+Get `Kanif-Setup-1.5.0.exe` from the [releases](../../releases/latest).
 
-- Windows 10 ou 11, 64 bits
-- [SDK .NET 10](https://dotnet.microsoft.com/download/dotnet/10.0) et [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) ; l'installateur propose de les télécharger s'ils manquent
-- Aucun droit d'administrateur nécessaire
-- L'installateur n'est pas signé : Windows peut afficher un avertissement
+- Windows 10 or 11, 64-bit
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) and [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/); the installer offers to download them if they are missing
+- No administrator rights needed
+- The installer is not signed: Windows may show a warning
 
-SHA-256 : `072cfe96146c2bc7ce52851aaf908be573d566e8750b9a48439b88c957826374`
+SHA-256: `072cfe96146c2bc7ce52851aaf908be573d566e8750b9a48439b88c957826374`
 
-## Ce qu'il fait
+## What it does
 
-- Exécuter un script ou un programme complet, et afficher objets et listes en tableaux
-- Interroger SQLite, SQL Server, PostgreSQL, MySQL, Oracle, DuckDB, Firebird et ClickHouse
-- Utiliser le `DbContext` d'un projet EF Core
-- Compléter, corriger, moderniser et déboguer le code
-- Demander de l'aide à Claude, si Claude Code est installé et connecté
+- Run a script or a complete program, and show objects and lists as tables
+- Query SQLite, SQL Server, PostgreSQL, MySQL, Oracle, DuckDB, Firebird and ClickHouse
+- Use the `DbContext` of an EF Core project
+- Complete, fix, modernize and debug code
+- Ask Claude for help, if Claude Code is installed and signed in
 
-Un script s'exécute avec tes droits Windows, sans isolation : n'exécute que du code auquel tu fais confiance. Quand tu demandes l'aide de Claude, ton script lui est envoyé.
+A script runs with your Windows permissions, without isolation: only run code you trust. When you ask Claude for help, your script is sent to it.
 
-## Conditions
+## Terms
 
-Kanif est gratuit. Son code source n'est pas publié. Voir les [conditions d'utilisation](CONDITIONS.txt) et les [licences des composants](COMPOSANTS.txt).
+Kanif is free. Its source code is not published. See the [terms of use](TERMS.txt) and the [component licenses](COMPONENTS.txt).

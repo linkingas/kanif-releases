@@ -1,0 +1,11 @@
+﻿KANIF TERMS OF USE
+
+1. Kanif may be installed and used free of charge, for personal or professional purposes.
+
+2. All rights in Kanif remain reserved to its author. The source code is not provided. The installer may be shared free of charge, complete and unmodified.
+
+3. Kanif contains components from other publishers, including Microsoft and Oracle. They remain subject to their own licenses, collected in the "licences" folder of the installation. By using Kanif, you agree to comply with them. In particular, except where the law allows it, you may not decompile the Microsoft and Oracle components, remove their rights notices or distribute them separately.
+
+4. A script runs with your Windows permissions, without isolation. Only run code you trust.
+
+5. Kanif is provided "as is", without any warranty. To the extent permitted by law, its author cannot be held liable for damage related to its use, including loss of data.

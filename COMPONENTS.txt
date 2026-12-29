@@ -1,6 +1,6 @@
-COMPOSANTS INCLUS DANS KANIF
+COMPONENTS INCLUDED IN KANIF
 
-Monaco Editor, monaco-vim, CodeMirror et xterm.js : voir le fichier LICENSE de leur dossier dans wwwroot.
+Monaco Editor, monaco-vim, CodeMirror and xterm.js: see the LICENSE file in their folder in wwwroot.
 
 ==============================================================================
 Azure.Core 1.65.0
