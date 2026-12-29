@@ -20,7 +20,7 @@ License: Apache-2.0
 Copyright © 2026
 https://fsprojects.github.io/fantomas/
 
-Texte complet : apache-2.0.txt
+Full text: apache-2.0.txt
 
 ==============================================================================
 Fantomas.FCS 8.1.5
@@ -28,7 +28,7 @@ License: Apache-2.0
 Copyright © 2026
 https://fsprojects.github.io/fantomas/
 
-Texte complet : apache-2.0.txt
+Full text: apache-2.0.txt
 
 ==============================================================================
 FSharp.Compiler.Service 43.10.115
@@ -18859,7 +18859,7 @@ License: Apache-2.0
 Copyright 2014-2026 SourceGear, LLC
 
 
-Texte complet : apache-2.0.txt
+Full text: apache-2.0.txt
 
 ==============================================================================
 SQLitePCLRaw.core 3.0.5
@@ -18867,7 +18867,7 @@ License: Apache-2.0
 Copyright 2014-2025 SourceGear, LLC
 
 
-Texte complet : apache-2.0.txt
+Full text: apache-2.0.txt
 
 ==============================================================================
 SQLitePCLRaw.provider.e_sqlite3 3.0.5
@@ -18875,7 +18875,7 @@ License: Apache-2.0
 Copyright 2014-2025 SourceGear, LLC
 
 
-Texte complet : apache-2.0.txt
+Full text: apache-2.0.txt
 
 ==============================================================================
 System.ClientModel 1.17.0
